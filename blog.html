@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Writing | Rithika Sai Konakalla</title>
+  <meta name="description" content="Notes on process engineering, machine learning, scientific AI, and things I'm working through."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="logo">Rithika Sai Konakalla</a>
+    <ul>
+      <li><a href="index.html#about">about</a></li>
+      <li><a href="projects.html">projects</a></li>
+      <li><a href="index.html#now">now</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <a class="backlink" href="index.html"><i class="ti ti-arrow-left"></i> back home</a>
+    <h1>Writing</h1>
+    <p>I enjoy explaining technical ideas, and writing them down is how I check whether I actually understand them. Mostly notes on things I'm working through: process concepts, things I've tried in projects, and whatever I'm reading.</p>
+  </div>
+</header>
+
+<div class="filter-row">
+  <div class="filter-inner">
+    <button class="ftag active" data-cat="all">all</button>
+    <button class="ftag" data-cat="process">process engineering</button>
+    <button class="ftag" data-cat="ai/ml">AI / ML</button>
+    <button class="ftag" data-cat="scientific ai">scientific AI</button>
+    <button class="ftag" data-cat="safety">safety</button>
+    <button class="ftag" data-cat="grad life">grad life</button>
+  </div>
+</div>
+
+<div class="posts">
+  <div class="posts-inner">
+
+  <!-- TO PUBLISH A POST:
+       1. change <article class="post-card draft"> to <a class="post-card" href="posts/your-post.html">
+       2. change the closing </article> to </a>
+       3. delete the <span class="draft-flag">draft</span> line -->
+
+  <article class="post-card draft" data-cat="scientific ai">
+    <div>
+      <div class="post-meta">
+        <span class="post-cat">scientific AI</span>
+        <span class="post-dot"></span>
+        <span class="post-read">6 min read</span>
+        <span class="post-dot"></span>
+        <span class="draft-flag">draft</span>
+      </div>
+      <p class="post-title">Splitting an extraction pipeline into stages</p>
+      <p class="post-excerpt">Notes on how the rare-earth pipeline ended up as five separate steps (detect, classify, extract, validate, summarize) and what that made easier to evaluate.</p>
+    </div>
+    <i class="ti ti-arrow-up-right post-arrow"></i>
+  </article>
+
+  <article class="post-card draft" data-cat="process">
+    <div>
+      <div class="post-meta">
+        <span class="post-cat">process engineering</span>
+        <span class="post-dot"></span>
+        <span class="post-read">5 min read</span>
+        <span class="post-dot"></span>
+        <span class="draft-flag">draft</span>
+      </div>
+      <p class="post-title">Working through recycle, bypass, and purge</p>
+      <p class="post-excerpt">A textbook balance is usually one pass through a box, but real processes send material back around. Notes on why these streams exist and what they change in a balance.</p>
+    </div>
+    <i class="ti ti-arrow-up-right post-arrow"></i>
+  </article>
+
+  <article class="post-card draft" data-cat="ai/ml">
+    <div>
+      <div class="post-meta">
+        <span class="post-cat">AI / ML</span>
+        <span class="post-dot"></span>
+        <span class="post-read">7 min read</span>
+        <span class="post-dot"></span>
+        <span class="draft-flag">draft</span>
+      </div>
+      <p class="post-title">What sensor drift does to a model trained on older data</p>
+      <p class="post-excerpt">Sensors age, foul, and get recalibrated, so the signal a model learned from slowly stops matching the one it sees. Some things I picked up from the gas sensor drift work.</p>
+    </div>
+    <i class="ti ti-arrow-up-right post-arrow"></i>
+  </article>
+
+  <article class="post-card draft" data-cat="process">
+    <div>
+      <div class="post-meta">
+        <span class="post-cat">process engineering</span>
+        <span class="post-dot"></span>
+        <span class="post-read">6 min read</span>
+        <span class="post-dot"></span>
+        <span class="draft-flag">draft</span>
+      </div>
+      <p class="post-title">Why separating rare earth elements is so difficult</p>
+      <p class="post-excerpt">Seventeen elements with very similar chemistry, and a separation problem that takes many stages to solve. A short primer on what I've picked up from the literature.</p>
+    </div>
+    <i class="ti ti-arrow-up-right post-arrow"></i>
+  </article>
+
+  <article class="post-card draft" data-cat="safety">
+    <div>
+      <div class="post-meta">
+        <span class="post-cat">safety</span>
+        <span class="post-dot"></span>
+        <span class="post-read">5 min read</span>
+        <span class="post-dot"></span>
+        <span class="draft-flag">draft</span>
+      </div>
+      <p class="post-title">What I learn from industrial accident case studies</p>
+      <p class="post-excerpt">Reconstructing one means thinking about the layout, the equipment, the operating state, and how individual failures interacted, which is a good way to learn how a process actually works.</p>
+    </div>
+    <i class="ti ti-arrow-up-right post-arrow"></i>
+  </article>
+
+  <article class="post-card draft" data-cat="grad life">
+    <div>
+      <div class="post-meta">
+        <span class="post-cat">grad life</span>
+        <span class="post-dot"></span>
+        <span class="post-read">4 min read</span>
+        <span class="post-dot"></span>
+        <span class="draft-flag">draft</span>
+      </div>
+      <p class="post-title">How I ended up doing computational work as a chemical engineer</p>
+      <p class="post-excerpt">Not a switch so much as a gradual drift. The questions I found interesting kept having a data or modeling component to them.</p>
+    </div>
+    <i class="ti ti-arrow-up-right post-arrow"></i>
+  </article>
+
+  </div>
+</div>
+
+<div class="coming-soon">
+  <p>These are still in progress. In the meantime, say hello at <a href="mailto:rithikasai03@gmail.com">rithikasai03@gmail.com</a>.</p>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <p>Rithika Sai Konakalla · 2026</p>
+    <div class="footer-links">
+      <a href="index.html">home</a>
+      <a href="projects.html">projects</a>
+      <a href="https://github.com/RithikaSai003" target="_blank" rel="noopener">github</a>
+      <a href="mailto:rithikasai03@gmail.com">email</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.ftag').forEach(tag => {
+    tag.addEventListener('click', () => {
+      document.querySelectorAll('.ftag').forEach(t => t.classList.remove('active'));
+      tag.classList.add('active');
+      const cat = tag.dataset.cat;
+      document.querySelectorAll('.post-card').forEach(card => {
+        card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'grid' : 'none';
+      });
+    });
+  });
+</script>
+
+</body>
+</html>

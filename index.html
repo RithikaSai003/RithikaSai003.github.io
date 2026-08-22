@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rithika Sai Konakalla</title>
+  <meta name="description" content="Chemical engineering master's student at Carnegie Mellon, working on scientific AI, time-series data, and industrial process engineering."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="logo">Rithika Sai Konakalla</a>
+    <ul>
+      <li><a href="#about">about</a></li>
+      <li><a href="projects.html">projects</a></li>
+      <li><a href="#now">now</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div>
+      <h1>Hi, I'm <em>Rithika Sai</em>.</h1>
+      <p class="hero-lede last">I'm an MS Chemical Engineering student at Carnegie Mellon, currently working on multimodal AI for scientific data extraction. Interested in process design, time-series ML, and improving how industrial processes actually run.</p>
+      <div class="hero-btns">
+        <a class="btn" href="#about"><i class="ti ti-arrow-down"></i> About me</a>
+        <a class="btn" href="mailto:rithikasai03@gmail.com"><i class="ti ti-mail"></i> Say hello</a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <img src="rithika.jpg" alt="Rithika Sai Konakalla" onerror="this.closest('.portrait').style.display='none'">
+    </figure>
+  </div>
+</header>
+
+<section id="about" class="fade-in tinted">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-label">About</span>
+      <span class="sec-rule"></span>
+    </div>
+    <div class="prose story">
+      <p>I studied Chemical Engineering at Anna University in Chennai, where my coursework, internships, and projects gave me experience across process engineering, control, safety, and experimental research. I spent time in industry at Chennai Petroleum, ESAB, and Dow, which gave me my first look at how the concepts I was learning showed up in actual processes and operations.</p>
+      <p>Toward the end of my undergraduate degree, more of my projects involved computation and process data, including soft sensors and reinforcement-learning-based process control. That interest continued at CMU through projects in process optimization, simulation, molecular machine learning, and time-series modeling.</p>
+      <p>I'm now part of the <strong>Kitchin Research Group</strong>, where my research focuses on extracting structured quantitative information from scientific literature. Simultaneously, I'm continuing to explore time-series ML and industrial/process engineering.</p>
+      <p>I'm also drawn to the practical end of engineering: process design, continuous improvement, and what it takes to turn a technical idea into something viable. One of my CMU projects paired a decision-support platform for waste-to-energy plants with its techno-economic and commercialization analysis, and that combination is something I'd like to do more of.</p>
+      <p>I'm still figuring out exactly where those interests will take me.</p>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="fade-in">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-label">A few things I've worked on</span>
+      <span class="sec-rule"></span>
+    </div>
+
+    <div class="row">
+      <div class="row-side">Research<br>2026 to present</div>
+      <div>
+        <h3>Extracting quantitative data from scientific literature</h3>
+        <p>A substantial amount of useful experimental data exists inside plots and tables in scientific papers. In the <strong>Kitchin Research Group</strong> I'm working on multimodal AI methods for recovering that automatically as structured data, currently in rare-earth solvent extraction literature.</p>
+        <p>This work is ongoing and being written up for publication. A related competition project, Sci-ImageMiner, placed <strong>Top 5 at ICDAR 2026</strong>.</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="row-side">Project</div>
+      <div>
+        <h3>Gas sensor drift</h3>
+        <p>Machine learning pipelines for gas classification and concentration prediction across six temporal batches of a 16-channel sensor array, evaluating how model performance degrades under temporal distribution shift. Working with that shift is part of what led to my current interest in time-series modeling.</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="row-side">Project</div>
+      <div>
+        <h3>Reinforcement learning on distillation control</h3>
+        <p>A reinforcement-learning-based gain scheduling framework in MATLAB/Simulink that adjusts reflux ratio to maintain target hexane purity in a distillation column, with the neural network models trained in Python.</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="row-side">Undergraduate<br>experimental</div>
+      <div>
+        <h3>Nanocellulose extraction from groundnut shell</h3>
+        <p>Lab research extracting nanocellulose from groundnut shell using recyclable deep eutectic solvents, with response surface methodology used to study and optimise the conditions. <strong>Best Poster, CHEMCON 2024.</strong></p>
+      </div>
+    </div>
+
+    <p class="section-foot">There's more (process simulation, optimization, molecular ML) over on the <a href="projects.html">projects page</a>.</p>
+  </div>
+</section>
+
+<section id="now" class="fade-in tinted">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-label">Currently · August 2026</span>
+      <span class="sec-rule"></span>
+    </div>
+    <!-- EDIT ME: this is the section to keep current -->
+    <ul class="now-list">
+      <li><span class="k">Learning</span><span>Time-series ML and industrial process design</span></li>
+      <li><span class="k">Building</span><span>Scientific data-extraction pipeline and research manuscript</span></li>
+      <li><span class="k">Reading</span><span>Process safety and industrial accident case studies</span></li>
+      <li><span class="k">Exploring</span><span>How process knowledge can inform data-driven modeling</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="personal" class="fade-in">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-label">Other things I like</span>
+      <span class="sec-rule"></span>
+    </div>
+    <div class="prose story">
+      <p>My favourite things to explain are <strong>industrial accident case studies</strong>. Working through one means reconstructing how the process was running, what equipment was involved, and how a handful of small failures lined up, which is where most of my interest in process safety comes from.</p>
+      <p>In my free time I read, work with oil pastels, and cook and bake. The reading is mostly Greek mythology, plus an unreasonable amount of thriller novels and nuclear engineering.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="fade-in tinted">
+  <div class="contact-inner">
+    <h2>Say hello :&#41;</h2>
+    <div class="contact-btns">
+      <a class="btn btn-primary" href="mailto:rithikasai03@gmail.com"><i class="ti ti-mail"></i> rithikasai03@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/rithika-sai" target="_blank" rel="noopener"><i class="ti ti-brand-linkedin"></i> LinkedIn</a>
+      <a class="btn" href="https://github.com/RithikaSai003" target="_blank" rel="noopener"><i class="ti ti-brand-github"></i> GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <p>Rithika Sai Konakalla · 2026</p>
+    <div class="footer-links">
+      <a href="projects.html">projects</a>
+      <a href="https://github.com/RithikaSai003" target="_blank" rel="noopener">github</a>
+      <a href="mailto:rithikasai03@gmail.com">email</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+    });
+  }, { threshold: 0.06 });
+  document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+</script>
+
+</body>
+</html>
